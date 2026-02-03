@@ -1,0 +1,12 @@
+# KiCAD backup files
+*.kicad_prl
+*.kicad_pro-bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*-backups/
+*.bak
+_autosave-*
+
+# Cache
+fp-info-cache
+*.tmp

@@ -1,0 +1,21 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,9.0.7*%
+%TF.CreationDate,2026-02-03T21:18:31+03:00*%
+%TF.ProjectId,Water Alarm,57617465-7220-4416-9c61-726d2e6b6963,vFEB2025*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Legend,Bot*%
+%TF.FilePolarity,Positive*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 9.0.7) date 2026-02-03 21:18:31*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%ADD10C,0.500000*%
+G04 APERTURE END LIST*
+D10*
+X115454000Y-77123232D02*
+X115454000Y-79408947D01*
+X116596857Y-78266089D02*
+X114311142Y-78266089D01*
+M02*
